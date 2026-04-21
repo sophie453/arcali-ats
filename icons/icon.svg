@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#6B1E2A"/>
+  <text x="256" y="310" font-family="Georgia, serif" font-size="240" font-weight="700"
+        fill="white" text-anchor="middle" letter-spacing="-8">A</text>
+  <text x="256" y="430" font-family="Georgia, serif" font-size="72" font-weight="400"
+        fill="rgba(255,255,255,0.75)" text-anchor="middle" letter-spacing="18">ARCALI</text>
+</svg>
